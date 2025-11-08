@@ -1,0 +1,46 @@
+{
+  "name": "nest-mono-ddd-cqrs",
+  "private": true,
+  "scripts": {
+    "start:dev:gateway": "nest start api-gateway --watch",
+    "start:dev:users": "nest start users-service --watch",
+    "start:all": "concurrently \"npm run start:dev:users\" \"npm run start:dev:gateway\"",
+    "build": "nest build",
+    "start:prod:gateway": "node dist/apps/api-gateway/main.js",
+    "start:prod:users": "node dist/apps/users-service/main.js"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/core": "^10.0.0",
+    "@nestjs/cqrs": "^10.0.0",
+    "@nestjs/microservices": "^10.0.0",
+    "@nestjs/mongoose": "^11.0.3",
+    "@nestjs/platform-express": "^10.4.20",
+    "@nestjs/swagger": "^7.4.2",
+    "@nestjs/typeorm": "^11.0.0",
+    "axios": "^1.13.1",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.2",
+    "mongoose": "^8.19.2",
+    "pg": "^8.16.3",
+    "reflect-metadata": "^0.1.13",
+    "rxjs": "^7.8.0",
+    "sqlite3": "^5.1.7",
+    "swagger-ui-express": "^5.0.1",
+    "typeorm": "^0.3.27",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.0.0",
+    "@nestjs/schematics": "^10.0.0",
+    "@nestjs/testing": "^10.0.0",
+    "@types/axios": "^0.9.36",
+    "@types/node": "^24.9.1",
+    "@types/uuid": "^10.0.0",
+    "concurrently": "^9.0.0",
+    "npm-run-all": "^4.1.5",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  }
+}
